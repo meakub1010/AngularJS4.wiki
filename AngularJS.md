@@ -31,23 +31,23 @@ According to the architecture diagram illustrated above, following are the 8 mai
 
 **1.** **Components** - in AngularJS controls the views. Component is defined as a class with export keyword and with the decorator @Component. Code for the component look like below
 
-`import { Component, OnInit } from '@angular/core';  
- import { Hero } from './hero';  
- import { HeroService } from './hero.service';  
-@Component({  
-    selector: 'my-dashboard',  
-    styleUrls: ['./dashboard.component.css'],  
-    templateUrl: './dashboard.component.html',  
-})  
-export class DashboardComponent implements OnInit {   
-    heroes: Hero[] = [];  
-    constructor(private heroService: HeroService){  
-    }
-    ngOnInit(): void {  
-        this.heroService.getHeroes()  
-            .then(heroes => this.heroes = heroes.slice(1, 5));  
-    }  
-}` 
+`import { Component, OnInit } from '@angular/core';`  
+ `import { Hero } from './hero';  `  
+ `import { HeroService } from './hero.service';  `  
+`@Component({  `  
+ `   selector: 'my-dashboard',  `  
+  `  styleUrls: ['./dashboard.component.css'],  `  
+   ` templateUrl: './dashboard.component.html',  `  
+`})  `  
+`export class DashboardComponent implements OnInit {   `  
+ `   heroes: Hero[] = [];  `  
+  `  constructor(private heroService: HeroService){  `  
+   ` } `  
+    `ngOnInit(): void {  `  
+     `   this.heroService.getHeroes()  `  
+      `      .then(heroes => this.heroes = heroes.slice(1, 5));  `  
+    `}  `  
+`}`  
 
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 

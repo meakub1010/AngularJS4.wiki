@@ -52,6 +52,18 @@ According to the architecture diagram illustrated above, following are the 8 mai
 
 **3.** **Templates** - is a form of HTML work as the companion of components that tells angular how to render the component.
 
+**4. Metadata** - Role of metadata in angular is very crucial. Through metadata you tell angular about a class. Unless you specify in metadata a class in angularjs is simply a JavaScript class. For example - if you need to consider a class as component, you must use @Component decorator and provide the selector, template/templateUrl information and more as follows.
+
+`import { Component } from '@angular/core';`  
+`@Component({`  
+`    selector: 'my-dashboard',`  
+`   styleUrls: ['./dashboard.component.css'],`  
+`    templateUrl: './dashboard.component.html',`  
+`})`  
+`export class DashboardComponent{ `  
+`    constructor(){ }`  
+`}`  
+
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 
 In AngularJS import statement and import array are totally unrelated and perform completely two different job.

@@ -76,15 +76,21 @@ Above **property binding** bind selectedHero to the hero property of the hero-de
 above binding statement call component's selectHero method. 
 
 **6. Directives** - A directive is a class with **@Directive** decorator. A component is also a directive with a template; a **@Component** decorator is actually a directive extended with template oriented features.  
+
 `export interface Component extends Directive {`  
 `}`  
 
-**7. Services** -  
+**7. Services** -  Service is a broad category encompassing any value, function or features that your application needs. 
+A service is typically a class that serve a narrow well defined purpose and do some thing specific very well.
 
-**8. Dependency Injection** - 
+**8. Dependency Injection** - is a way to supply a new instance of a class with the full formed dependencies to it. Angular dependency injection to provide new components with the services they need.  
+
+`constructor(private service: HeroService) { }`  
+
+looking at the constructor angular know that the component above needs the HeroService. So when angular creates a component it first asks an injector for the services that the component requires.  
 
 
-**Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
+**Q. What is the difference between import statements at the top of the file and import array with NgModule?**  
 
 In AngularJS import statement and import array are totally unrelated and perform completely two different job.
 

@@ -3,6 +3,8 @@
 ### Welcome to the AngularJS! 
 ____
 
+Angular is a framework that helps build client application using HTML along with JavaScript or Type Script like languages that can be compiled to JavaScript.
+
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 
 In AngularJS import statement and import array are totally unrelated and perform completely two different job.

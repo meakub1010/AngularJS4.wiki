@@ -9,7 +9,11 @@ Angular is a framework that helps build client application using HTML along with
 -----
 ![angularjs architecture](https://angular.io/resources/images/devguide/architecture/overview2.png)
 
-> image copied from original angularjs learning blogs.
+> e.g. image copied from original angularjs learning blogs.
+
+**Q. What are the main building blocks in AngularJS application architecture?**
+
+According to the architecture diagram illustrated above, following are the 8 main building blocks of an AngularJS application.
 
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 

@@ -15,6 +15,20 @@ Angular is a framework that helps build client application using HTML along with
 
 According to the architecture diagram illustrated above, following are the 8 main building blocks of an AngularJS application.
 
+**1.** **Modules** -  By nature angular apps are modular. AngularJS has its own modularity system called **Angular Modules or NgModules**. Each angular application has at least only one module called root module conventionally named as 
+**AppModule**. This is what the code for a simple app module look like 
+
+`import { NgModule }      from '@angular/core';`  
+`import { BrowserModule } from '@angular/platform-browser';`  
+`@NgModule({`  
+  `imports:      [ BrowserModule ],`  
+  `providers:    [ Logger ],`  
+  `declarations: [ AppComponent ],`  
+  `exports:      [ AppComponent ],`  
+  `bootstrap:    [ AppComponent ]`  
+`})`  
+`export class AppModule { }`  
+
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 
 In AngularJS import statement and import array are totally unrelated and perform completely two different job.

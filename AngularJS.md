@@ -66,9 +66,18 @@ According to the architecture diagram illustrated above, following are the 8 mai
 
 **5. Data binding** - Mechanism that helps coordination between part of the template and part of the component. For example -
 `<li>{{hero.name}}</li>`    
--above interpolation display component's hero.name property inside \<li> element.    
+Above interpolation display component's hero.name property inside \<li> element.    
 
-**6. Directives** -
+`<hero-detail [hero]="selectedHero"></hero-detail>`    
+Above **property binding** bind selectedHero to the hero property of the hero-detail component.
+ 
+**Event binding** 
+`<li (click)="selectHero(hero)"></li> ` 
+above binding statement call component's selectHero method. 
+
+**6. Directives** - A directive is a class with **@Directive** decorator. A component is also a directive with a template; a **@Component** decorator is actually a directive extended with template oriented features.  
+`export interface Component extends Directive {`  
+`}`  
 
 **7. Services** -  
 

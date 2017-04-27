@@ -9,4 +9,4 @@ In AngularJS import statement and import array are totally unrelated and perform
 
 **1.** Through **import statements** you can get access to other symbols defined in some external files so you can     reference them within current file.
 
-**2.** Module's **import array** exclusively appears with @NgModule meta data object. It tells about the other specific angular modules that application needs to function properly. 
+**2.** Module's **import array** exclusively appears with **@NgModule** meta data object. It tells about the other specific angular modules that application needs to function properly. 

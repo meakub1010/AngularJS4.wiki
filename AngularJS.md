@@ -64,6 +64,17 @@ According to the architecture diagram illustrated above, following are the 8 mai
 `    constructor(){ }`  
 `}`  
 
+**5. Data binding** - Mechanism that helps coordination between part of the template and part of the component. For example -
+`<li>{{hero.name}}</li>`    
+-above interpolation display component's hero.name property inside \<li> element.    
+
+**6. Directives** -
+
+**7. Services** -  
+
+**8. Dependency Injection** - 
+
+
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 
 In AngularJS import statement and import array are totally unrelated and perform completely two different job.

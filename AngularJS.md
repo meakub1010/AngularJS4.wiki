@@ -29,7 +29,7 @@ According to the architecture diagram illustrated above, following are the 8 mai
 `})`  
 `export class AppModule { }`  
 
-**1.** **Components** - in AngularJS controls the views. Component is defined as a class with export keyword and with the decorator @Component. Code for the component look like below
+**2.** **Components** - in AngularJS controls the views. Component is defined as a class with export keyword and with the decorator @Component. Code for the component look like below
 
 `import { Component, OnInit } from '@angular/core';`  
  `import { Hero } from './hero';  `  
@@ -48,6 +48,9 @@ According to the architecture diagram illustrated above, following are the 8 mai
       `      .then(heroes => this.heroes = heroes.slice(1, 5));  `  
     `}  `  
 `}`  
+
+
+**3.** **Templates** - is a form of HTML work as the companion of components that tells angular how to render the component.
 
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 

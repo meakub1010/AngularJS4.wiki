@@ -1,4 +1,7 @@
-Welcome to the AngularJS wiki!
+
+
+### Welcome to the AngularJS wiki! 
+____
 
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 

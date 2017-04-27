@@ -6,8 +6,10 @@ ____
 Angular is a framework that helps build client application using HTML along with JavaScript or Type Script like languages that can be compiled to JavaScript.
 
 ### Architecture
-
+-----
 ![angularjs architecture](https://angular.io/resources/images/devguide/architecture/overview2.png)
+
+> image copied from original angularjs learning blogs.
 
 **Q. What is the difference between import statements at the top of the file and import array with NgModule ?**  
 

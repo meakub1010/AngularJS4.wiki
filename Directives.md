@@ -13,7 +13,7 @@ There are three different kinds of directives in Angular.
 
 
 
-### Create A Directive 
+### Create an Attribute Directive 
 ***
 `import { Directive, ElementRef, Input } from '@angular/core';`  
 

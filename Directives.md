@@ -32,3 +32,11 @@ There are three different kinds of directives in Angular.
 * **ElementRef** will be injected through the constructor so the code can access the DOM element. 
 * **Directive** provides the functionality of the @**Directive**
 * **Input** allows data to flow from the binding expression into the directive.
+
+By the position of the property in the binding you can tell whether it needs **@Input** or not.  
+
+`<p [myHighlight]="color">Highlight me!</p>`  
+
+
+Here, the color property is on the **right side of the expression** belongs to the template's component. Template and component trust each other and no **@Input** decorator required.  
+But 'myHighlight' property is an alias to the **HighlightDirective** not a property to the template's component. So they don't trust each other. So the directive property must need to carry **@Input** decorator.

@@ -30,5 +30,5 @@ There are three different kinds of directives in Angular.
 
 **Notes on Code:** 
 * **ElementRef** will be injected through the constructor so the code can access the DOM element. 
-* **Directive** provides the functionality of the @Directive
+* **Directive** provides the functionality of the @**Directive**
 * **Input** allows data to flow from the binding expression into the directive.
